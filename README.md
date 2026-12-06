@@ -23,7 +23,7 @@ Full-stack development · Design · Deployment
 
 ### Featured
 
-**Owlsight** — a lightweight system monitor, cleaner and optimizer for Windows 10 and 11: live telemetry, a one-click *Why is it slow?* check, startup impact ratings and an always-on-top widget. *Coming soon.*
+**[Owlsight](https://github.com/theowlstack/owlsight-releases)** — a lightweight system monitor, cleaner and optimizer for Windows 10 and 11: live telemetry, a one-click *Why is it slow?* check, startup impact ratings and an always-on-top widget. **[Download for Windows →](https://github.com/theowlstack/owlsight-releases/releases/latest)**
 
 ### Toolbox
 
