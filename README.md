@@ -12,13 +12,13 @@
 
 ### What we build
 
-<img src="assets/what-we-build-v5.svg" width="100%" alt="What we build: web applications, desktop software, mobile apps, explainer videos" />
+<img src="assets/what-we-build-v6.svg" width="100%" alt="What we build: web applications, desktop software, mobile apps, explainer videos" />
 
 ### Featured
 
 <p align="center">
-  <a href="https://github.com/theowlstack/owlsight-releases/releases/latest"><img src="assets/card-owlsight-v5.svg" width="49%" alt="Owlsight: system monitor, cleaner and optimizer for Windows" /></a>
-  <a href="https://github.com/theowlstack/owlfi-releases/releases/latest"><img src="assets/card-owlfi-v5.svg" width="49%" alt="OwlFi: Wi-Fi and network troubleshooter for Windows" /></a>
+  <a href="https://github.com/theowlstack/owlsight-releases/releases/latest"><img src="assets/card-owlsight-v6.svg" width="49%" alt="Owlsight: system monitor, cleaner and optimizer for Windows" /></a>
+  <a href="https://github.com/theowlstack/owlfi-releases/releases/latest"><img src="assets/card-owlfi-v6.svg" width="49%" alt="OwlFi: Wi-Fi and network troubleshooter for Windows" /></a>
 </p>
 
 ### Toolbox
@@ -27,6 +27,6 @@
 
 ### Work with us
 
-<a href="mailto:theowlstackofficial@gmail.com"><img src="assets/work-with-us-v5.svg" width="100%" alt="Work with us: write to theowlstackofficial@gmail.com" /></a>
+<a href="mailto:theowlstackofficial@gmail.com"><img src="assets/work-with-us-v6.svg" width="100%" alt="Work with us: write to theowlstackofficial@gmail.com" /></a>
 
 <div align="center"><sub>© 2026 TheOwlStack</sub></div>
