@@ -1,11 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/theowlstack.png?size=240" width="120" alt="TheOwlStack logo" />
-
-# TheOwlStack
-
-**Web and desktop software, crafted with care.**<br/>
-Full-stack development · Design · Deployment
+<img src="assets/banner.svg" alt="TheOwlStack: web and desktop software, crafted with care" width="100%" />
 
 [![YouTube](https://img.shields.io/badge/YouTube-@theowlstack-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@theowlstack)
 [![YouTube Malayalam](https://img.shields.io/badge/YouTube-Malayalam-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@TheOwlStackMalayalam)
@@ -23,9 +18,10 @@ Full-stack development · Design · Deployment
 
 ### Featured
 
-**[Owlsight](https://github.com/theowlstack/owlsight-releases)** — a lightweight system monitor, cleaner and optimizer for Windows 10 and 11: live telemetry, a one-click *Why is it slow?* check, startup impact ratings and an always-on-top widget. **[Download for Windows →](https://github.com/theowlstack/owlsight-releases/releases/latest)**
-
-**[OwlFi](https://github.com/theowlstack/owlfi-releases)** — a Wi-Fi and network troubleshooter for Windows 10 and 11: a health score, speed test, devices on your network, router compatibility check, and one-click fixes for common problems. **[Download for Windows →](https://github.com/theowlstack/owlfi-releases/releases/latest)**
+<p align="center">
+  <a href="https://github.com/theowlstack/owlsight-releases/releases/latest"><img src="assets/card-owlsight.svg" width="49%" alt="Owlsight: system monitor, cleaner and optimizer for Windows" /></a>
+  <a href="https://github.com/theowlstack/owlfi-releases/releases/latest"><img src="assets/card-owlfi.svg" width="49%" alt="OwlFi: Wi-Fi and network troubleshooter for Windows" /></a>
+</p>
 
 ### Toolbox
 
