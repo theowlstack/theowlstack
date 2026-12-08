@@ -12,10 +12,7 @@
 
 ### What we build
 
-- **Web applications** — business systems, online stores and content sites, from the database to deployment.
-- **Desktop software** — fast, native Windows apps that keep your data on your machine.
-- **Mobile apps** — Android apps and cross-platform apps built with Flutter.
-- **Explainer videos** — short, clear walkthroughs of developer tools on YouTube, in English and Malayalam.
+<img src="assets/what-we-build-nb.svg" width="100%" alt="What we build: web applications, desktop software, mobile apps, explainer videos" />
 
 ### Featured
 
@@ -30,6 +27,6 @@
 
 ### Work with us
 
-Have a project in mind? Write to **[theowlstackofficial@gmail.com](mailto:theowlstackofficial@gmail.com)**.
+<a href="mailto:theowlstackofficial@gmail.com"><img src="assets/work-with-us-nb.svg" width="100%" alt="Work with us: write to theowlstackofficial@gmail.com" /></a>
 
 <div align="center"><sub>© 2026 TheOwlStack</sub></div>
