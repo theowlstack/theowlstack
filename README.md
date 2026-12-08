@@ -25,21 +25,7 @@
 
 ### Toolbox
 
-![PHP](https://img.shields.io/badge/PHP-0B1629?style=flat-square&logo=php&logoColor=9DFA39)
-![Laravel](https://img.shields.io/badge/Laravel-0B1629?style=flat-square&logo=laravel&logoColor=9DFA39)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-0B1629?style=flat-square&logo=codeigniter&logoColor=9DFA39)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1629?style=flat-square&logo=javascript&logoColor=9DFA39)
-![jQuery](https://img.shields.io/badge/jQuery-0B1629?style=flat-square&logo=jquery&logoColor=9DFA39)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1629?style=flat-square&logo=tailwindcss&logoColor=9DFA39)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0B1629?style=flat-square&logo=bootstrap&logoColor=9DFA39)
-![HTML5](https://img.shields.io/badge/HTML5-0B1629?style=flat-square&logo=html5&logoColor=9DFA39)
-![CSS](https://img.shields.io/badge/CSS-0B1629?style=flat-square&logo=css&logoColor=9DFA39)
-![C#](https://img.shields.io/badge/C%23-0B1629?style=flat-square&logo=dotnet&logoColor=9DFA39)
-![.NET](https://img.shields.io/badge/.NET-0B1629?style=flat-square&logo=dotnet&logoColor=9DFA39)
-![WinUI](https://img.shields.io/badge/WinUI_3-0B1629?style=flat-square&logo=windows&logoColor=9DFA39)
-![Python](https://img.shields.io/badge/Python-0B1629?style=flat-square&logo=python&logoColor=9DFA39)
-![Android](https://img.shields.io/badge/Android-0B1629?style=flat-square&logo=android&logoColor=9DFA39)
-![Flutter](https://img.shields.io/badge/Flutter-0B1629?style=flat-square&logo=flutter&logoColor=9DFA39)
+<img src="assets/toolbox.svg" width="100%" alt="Toolbox: PHP, Laravel, CodeIgniter, JavaScript, jQuery, Tailwind CSS, Bootstrap, HTML5, CSS, C#, .NET, WinUI 3, Python, Android, Flutter" />
 
 ### Work with us
 
