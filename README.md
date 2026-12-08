@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-nb.svg" alt="TheOwlStack: web and desktop software, crafted with care" width="100%" />
+<img src="assets/banner-nb2.svg" alt="TheOwlStack: web, desktop and mobile software, crafted with care" width="100%" />
 
 [![YouTube](https://img.shields.io/badge/YouTube-@theowlstack-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@theowlstack)
 [![YouTube Malayalam](https://img.shields.io/badge/YouTube-Malayalam-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@TheOwlStackMalayalam)
@@ -14,6 +14,7 @@
 
 - **Web applications** — business systems, online stores and content sites, from the database to deployment.
 - **Desktop software** — fast, native Windows apps that keep your data on your machine.
+- **Mobile apps** — Android apps and cross-platform apps built with Flutter.
 - **Explainer videos** — short, clear walkthroughs of developer tools on YouTube, in English and Malayalam.
 
 ### Featured
