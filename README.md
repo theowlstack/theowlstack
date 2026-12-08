@@ -41,6 +41,7 @@ Full-stack development · Design · Deployment
 ![C#](https://img.shields.io/badge/C%23-0B1629?style=flat-square&logo=dotnet&logoColor=9DFA39)
 ![.NET](https://img.shields.io/badge/.NET-0B1629?style=flat-square&logo=dotnet&logoColor=9DFA39)
 ![WinUI](https://img.shields.io/badge/WinUI_3-0B1629?style=flat-square&logo=windows&logoColor=9DFA39)
+![Python](https://img.shields.io/badge/Python-0B1629?style=flat-square&logo=python&logoColor=9DFA39)
 
 ### Work with us
 
