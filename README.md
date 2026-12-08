@@ -25,6 +25,8 @@ Full-stack development · Design · Deployment
 
 **[Owlsight](https://github.com/theowlstack/owlsight-releases)** — a lightweight system monitor, cleaner and optimizer for Windows 10 and 11: live telemetry, a one-click *Why is it slow?* check, startup impact ratings and an always-on-top widget. **[Download for Windows →](https://github.com/theowlstack/owlsight-releases/releases/latest)**
 
+**[OwlFi](https://github.com/theowlstack/owlfi-releases)** — a Wi-Fi and network troubleshooter for Windows 10 and 11: a health score, speed test, devices on your network, router compatibility check, and one-click fixes for common problems. **[Download for Windows →](https://github.com/theowlstack/owlfi-releases/releases/latest)**
+
 ### Toolbox
 
 ![PHP](https://img.shields.io/badge/PHP-0B1629?style=flat-square&logo=php&logoColor=9DFA39)
