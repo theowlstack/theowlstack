@@ -12,7 +12,7 @@
 
 ### What we build
 
-<img src="assets/what-we-build-v3.svg" width="100%" alt="What we build: web applications, desktop software, mobile apps, explainer videos" />
+<img src="assets/what-we-build-v4.svg" width="100%" alt="What we build: web applications, desktop software, mobile apps, explainer videos" />
 
 ### Featured
 
