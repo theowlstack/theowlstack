@@ -42,6 +42,9 @@ Full-stack development · Design · Deployment
 ![.NET](https://img.shields.io/badge/.NET-0B1629?style=flat-square&logo=dotnet&logoColor=9DFA39)
 ![WinUI](https://img.shields.io/badge/WinUI_3-0B1629?style=flat-square&logo=windows&logoColor=9DFA39)
 ![Python](https://img.shields.io/badge/Python-0B1629?style=flat-square&logo=python&logoColor=9DFA39)
+![Android](https://img.shields.io/badge/Android-0B1629?style=flat-square&logo=android&logoColor=9DFA39)
+![Flutter](https://img.shields.io/badge/Flutter-0B1629?style=flat-square&logo=flutter&logoColor=9DFA39)
+![Python](https://img.shields.io/badge/Python-0B1629?style=flat-square&logo=python&logoColor=9DFA39)
 
 ### Work with us
 
